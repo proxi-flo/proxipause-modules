@@ -6,57 +6,66 @@
     {
       "id": "historique",
       "nom": "Historique & rapports",
-      "description": "Toutes les opérations faites dans l'application, et leur export Excel ou CSV.",
+      "description": "Toutes les opérations faites, avec leurs fichiers.",
       "sous_titre": "Opérations, contrôles et rapports",
       "categorie": "Pour tous les postes",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "version_min_appli": "3.0.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouvelle présentation ; chaque opération indique le prénom et la version du module utilisé.",
-      "fichier": "modules/historique/historique-2.0.0.ppmod",
-      "sha256": "bddc1fc6c9a84af4ef7a7e81d76fe93ee56a0fac789364ad160429d72b32edb1",
-      "taille": 4402,
+      "nouveautes": "Nouvelle icône et présentation de la tuile, comme sur la maquette validée.",
+      "fichier": "modules/historique/historique-2.0.1.ppmod",
+      "sha256": "2705dc2c4202161c171e93a629a37b7c1279ba43640402729cb8c7cf2b264221",
+      "taille": 4330,
       "installation_de_base": true,
       "publie_le": "2026-11-30"
     },
     {
       "id": "pnm",
       "nom": "Transformation PNM",
-      "description": "Transformer l'export des factures d'EBP en fichier prêt à importer dans Sage 100.",
+      "description": "Transformer l'export EBP pour l'importer dans Sage 100.",
       "sous_titre": "Export EBP → import Sage 100",
       "categorie": "Comptabilité",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "version_min_appli": "3.0.0",
       "fonctions_suggerees": [
         "Comptabilité",
         "Direction"
       ],
-      "nouveautes": "Nouvelle présentation en 3 étapes, glisser-déposer du PNM ; mêmes règles de transformation qu'en 2.2.",
-      "fichier": "modules/pnm/pnm-2.0.0.ppmod",
-      "sha256": "1a1d47ee10f70ec9bd61e497750c3972db28a62d19801b1a83a67528e05e460c",
-      "taille": 9683,
+      "nouveautes": "Nouvelle icône et présentation de la tuile, comme sur la maquette validée.",
+      "fichier": "modules/pnm/pnm-2.0.1.ppmod",
+      "sha256": "28955a9ae98cbfe7b2429df413c210156752f90cc6d232565551c4711b467001",
+      "taille": 9617,
       "installation_de_base": false,
       "publie_le": "2026-11-30"
     },
     {
       "id": "rgpd",
       "nom": "Protection des données",
-      "description": "Vérifier, anonymiser ou masquer un fichier avant de le confier à une IA.",
+      "description": "Vérifier, anonymiser ou masquer un fichier avant de l'envoyer à une IA.",
       "sous_titre": "Avant tout envoi à une IA : vérifier, anonymiser, reconstruire, masquer",
       "categorie": "Pour tous les postes",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "version_min_appli": "3.0.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouvelle présentation en étapes, glisser-déposer des fichiers ; mêmes contrôles qu'en 2.2.",
-      "fichier": "modules/rgpd/rgpd-2.0.0.ppmod",
-      "sha256": "6028805ae2f431deef7ad6a4921620dd80d046b158010403e8fdd56a02e718d1",
-      "taille": 22387,
+      "nouveautes": "Nouvelle présentation de la tuile, comme sur la maquette validée.",
+      "fichier": "modules/rgpd/rgpd-2.0.1.ppmod",
+      "sha256": "d2ddcb404d64f2ae0e5f424fe0892ff1849d20728bb2c5d0fae7d054ccd193c9",
+      "taille": 22267,
       "installation_de_base": true,
       "publie_le": "2026-11-30"
     }
-  ]
+  ],
+  "installateur": {
+    "version": "3.0.0",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.0.0/ProxiPause_Outils_3.0.0_installation.exe",
+    "sha256": "60497bb5ccfff2ec6a59da88adeeba8be0faa5e133a95ba2c96a8528df446e52",
+    "taille": 109100061,
+    "titre": "3.0.0 – 30/11/2026 – ProxiPause Outils (lot 1 : le socle)",
+    "nouveautes": "L'application change de nom et de présentation : « ProxiPause Administratif » devient\n**ProxiPause Outils**, pour tous les postes de ProxiPause.\n\n- **Nouvelle présentation** : une page d'accueil avec des tuiles (« Bonjour Caroline »), une\n  recherche, les dernières opérations, et un écran clair en 3 étapes pour chaque outil.\n- **Premier lancement** : l'application demande votre prénom (et, si vous voulez, votre fonction)\n  pour préparer votre page d'accueil. Modifiable dans Réglages › Mon profil.\n- **Vos données suivent** : au premier lancement, le dossier `Documents\\ProxiPause Administratif`\n  est copié dans `Documents\\ProxiPause Outils`, vérifié, puis l'ancien dossier est renommé\n  « (ancien – copié vers ProxiPause Outils) ». Rien n'est supprimé. Si l'ancienne application est\n  encore installée, elle travaille désormais sur les mêmes données.\n- **Modules** : chaque outil est un module, avec son propre numéro de version. Installation de\n  base : Protection des données et Historique & rapports. Les autres outils s'ajoutent depuis\n  « + Ajouter un module » : il suffit de cliquer sur « Installer », le module est téléchargé et\n  rangé par l'application (le dossier partagé et l'installation depuis un fichier restent possibles,\n  repliés en bas de la page, pour un PC sans internet).\n- **Mises à jour automatiques** : quand le PC est connecté, l'application vérifie chaque jour si une\n  nouvelle version d'un module est publiée ; une carte « Mise à jour disponible » apparaît alors sur\n  l'accueil (« Mettre à jour » ou « Plus tard », rappel dans 7 jours).\n- **Mise à jour de l'application** : quand une nouvelle version de ProxiPause Outils est publiée,\n  l'accueil le signale ; elle s'installe seulement si vous cliquez sur « Installer maintenant » et\n  confirmez (l'application se ferme, s'installe en une minute environ, puis se rouvre ; vos données ne\n  bougent pas). Aussi dans Réglages › À propos et aide › « Rechercher une nouvelle version ».\n- **Sécurité des mises à jour** : avant d'installer une nouvelle version d'un module, ses données\n  sont sauvegardées ; en cas de problème, l'ancienne version revient toute seule. Réglages › Mes\n  modules permet aussi de revenir à la version précédente ou de désinstaller (les données restent).\n- **Réglages** : profil, modules, ordre et affichage des tuiles de l'accueil, dossier des données\n  (sauvegarde complète, restauration), nouveautés, mode d'emploi, journal des erreurs.\n- **Mise en page conforme à la maquette validée** (`docs/maquettes/accueil_reference.html`) : contenu dans\n  une colonne centrée avec des marges, bandeau crème avec son trait vert, « Mes modules » et « Dernières\n  opérations » ; même cadre sur tous les écrans.\n- **Protection des données 2.0.1** : mêmes contrôles qu'en 2.2, présentés en 4 gros boutons\n  (Vérification RGPD, Anonymiser, Reconstruire, Masquer) ; fichiers à glisser-déposer.\n- **Historique & rapports 2.0.1** : chaque opération indique le prénom de la personne et la version\n  du module utilisé ; export Excel / CSV comme avant.\n- Installation sans droits administrateur et sans Anaconda ; nouvelle icône « tasse modules ».\n- **Transformation PNM 2.0.1** (module du catalogue, à ajouter depuis « + Ajouter un module ») :\n  mêmes règles qu'en 2.2 (journaux, comptes à 6 chiffres, table des clients EBP → Sage, contrôle de\n  l'équilibre), en 3 étapes avec glisser-déposer du PNM ; la tuile indique si le PNM du mois est fait.\n- Pas encore dans la 3.0.0 : Relevé bancaire et Bons de livraison (ils arrivent comme modules du\n  catalogue dans les lots suivants).",
+    "publie_le": "2026-11-30"
+  }
 }
