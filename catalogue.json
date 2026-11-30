@@ -1,7 +1,7 @@
 {
   "format": 1,
   "application": "ProxiPause Outils",
-  "version_application": "3.1.1",
+  "version_application": "3.2.0",
   "modules": [
     {
       "id": "historique",
@@ -27,16 +27,16 @@
       "description": "Transformer l'export EBP pour l'importer dans Sage 100.",
       "sous_titre": "Export EBP → import Sage 100",
       "categorie": "Comptabilité",
-      "version": "2.0.1",
-      "version_min_appli": "3.0.0",
+      "version": "2.1.0",
+      "version_min_appli": "3.2.0",
       "fonctions_suggerees": [
         "Comptabilité",
         "Direction"
       ],
-      "nouveautes": "Nouvelle icône et présentation de la tuile, comme sur la maquette validée.",
-      "fichier": "modules/pnm/pnm-2.0.1.ppmod",
-      "sha256": "28955a9ae98cbfe7b2429df413c210156752f90cc6d232565551c4711b467001",
-      "taille": 9617,
+      "nouveautes": "Choix de la société avant la transformation (ACCOM, ADL, FERRERO : VE → VEN ; PROXIPAUSE : VE reste VE) ; colonnes Échéance, Type et Devise, et position de chaque colonne dans le fichier PNM.",
+      "fichier": "modules/pnm/pnm-2.1.0.ppmod",
+      "sha256": "be91c9b54a2e432101b31d350054b3afa5572e712fd0e7fcb35ff730c4bdbd8a",
+      "taille": 12561,
       "installation_de_base": false,
       "publie_le": "2026-11-30"
     },
@@ -60,12 +60,12 @@
     }
   ],
   "installateur": {
-    "version": "3.1.1",
-    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.1.1/ProxiPause_Outils_3.1.1_installation.exe",
-    "sha256": "657d2d902e39ac029ca738c57ad46bcc463509866798880c802c943ba128bbb8",
-    "taille": 109145996,
-    "titre": "3.1.1 – 30/11/2026 – Corrections des mises à jour",
-    "nouveautes": "- Après une mise à jour de l'application, l'écran s'affiche bien avec la nouvelle présentation (la\n  fenêtre ne réutilise plus les pages gardées en mémoire par la version précédente).\n- Une nouvelle version est cherchée à chaque ouverture de l'application (et non plus une fois par jour) :\n  elle est proposée aussitôt sur l'accueil, toujours avec votre accord.\n- Un double clic sur un bouton (ex. « Vérifier les mises à jour ») ne lance plus l'action deux fois.",
+    "version": "3.2.0",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.2.0/ProxiPause_Outils_3.2.0_installation.exe",
+    "sha256": "61d35514e5aad05e33e7017585cb11a01a1c80db83f0a55b4af68494123d5e0e",
+    "taille": 109152494,
+    "titre": "3.2.0 – 30/11/2026 – Transformation PNM 2.1.0 : choix de la société",
+    "nouveautes": "- **Transformation PNM 2.1.0** (maquette `docs/maquettes/pnm_societes.png`) :\n  - étape 01 « Pour quelle société ? » avant la transformation : ACCOM, ADL et FERRERO passent le journal\n    VE en VEN ; PROXIPAUSE garde VE. Les autres règles (comptes à 6 chiffres, table des clients, préfixe\n    411) ne changent pas ;\n  - la société est présélectionnée d'après la 1re ligne du fichier PNM ; si votre choix est différent,\n    l'application vous prévient avant l'export (sans bloquer) ;\n  - les sociétés et leurs journaux se règlent dans « Réglages du module » : une nouvelle société s'ajoute\n    sans modifier le programme ;\n  - la société choisie est enregistrée dans l'historique de l'export ;\n  - tableau de vérification : la position de chaque colonne dans le fichier PNM sous son titre\n    (ex. « col. 78-83 »), et les colonnes Échéance (JJ/MM/AA), Type d'écriture et Devise, affichées\n    seulement et recopiées à l'identique.\n- Application 3.2.0 : la devise est lue en col. 139-141 du fichier PNM (position vérifiée sur un export EBP réel ; règle commune de transformation). Le fichier fictif `exemples/pnm_fictif_test.pnm` reprend exactement ce format (lignes de 141 caractères), avec son fichier final attendu pour un test automatique.",
     "publie_le": "2026-11-30"
   }
 }
