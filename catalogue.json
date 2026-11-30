@@ -46,15 +46,15 @@
       "description": "Vérifier, anonymiser ou masquer un fichier avant de l'envoyer à une IA.",
       "sous_titre": "Avant tout envoi à une IA : vérifier, anonymiser, reconstruire, masquer",
       "categorie": "Pour tous les postes",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "version_min_appli": "3.1.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouvel écran « Vérifier un fichier » : le fichier s'affiche, chaque problème est localisé (Onglet « Clients » · Cellule F7, Page 2 · ligne 14) et se traite case par case ; images acceptées.",
-      "fichier": "modules/rgpd/rgpd-2.1.0.ppmod",
-      "sha256": "ca0ac67b4551ed4bf293254f08d3288db05448c3069449be78a9663bc2af9dc3",
-      "taille": 35381,
+      "nouveautes": "Choisir vous-même les cases (clic, Ctrl + clic, colonne entière), voir le fichier modifié puis valider ou revenir en arrière ; plus d'étape « Régler ».",
+      "fichier": "modules/rgpd/rgpd-2.2.0.ppmod",
+      "sha256": "3e523bcf0522c9994446fd6c556c3727dc8e6edd749d6dfce6e2cdb7cf23f57c",
+      "taille": 40089,
       "installation_de_base": true,
       "publie_le": "2026-11-30"
     }
