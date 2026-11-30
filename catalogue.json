@@ -1,7 +1,7 @@
 {
   "format": 1,
   "application": "ProxiPause Outils",
-  "version_application": "3.0.0",
+  "version_application": "3.1.0",
   "modules": [
     {
       "id": "historique",
@@ -46,26 +46,26 @@
       "description": "Vérifier, anonymiser ou masquer un fichier avant de l'envoyer à une IA.",
       "sous_titre": "Avant tout envoi à une IA : vérifier, anonymiser, reconstruire, masquer",
       "categorie": "Pour tous les postes",
-      "version": "2.0.1",
-      "version_min_appli": "3.0.0",
+      "version": "2.1.0",
+      "version_min_appli": "3.1.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouvelle présentation de la tuile, comme sur la maquette validée.",
-      "fichier": "modules/rgpd/rgpd-2.0.1.ppmod",
-      "sha256": "d2ddcb404d64f2ae0e5f424fe0892ff1849d20728bb2c5d0fae7d054ccd193c9",
-      "taille": 22267,
+      "nouveautes": "Nouvel écran « Vérifier un fichier » : le fichier s'affiche, chaque problème est localisé (Onglet « Clients » · Cellule F7, Page 2 · ligne 14) et se traite case par case ; images acceptées.",
+      "fichier": "modules/rgpd/rgpd-2.1.0.ppmod",
+      "sha256": "ca0ac67b4551ed4bf293254f08d3288db05448c3069449be78a9663bc2af9dc3",
+      "taille": 35381,
       "installation_de_base": true,
       "publie_le": "2026-11-30"
     }
   ],
   "installateur": {
-    "version": "3.0.0",
-    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.0.0/ProxiPause_Outils_3.0.0_installation.exe",
-    "sha256": "60497bb5ccfff2ec6a59da88adeeba8be0faa5e133a95ba2c96a8528df446e52",
-    "taille": 109100061,
-    "titre": "3.0.0 – 30/11/2026 – ProxiPause Outils (lot 1 : le socle)",
-    "nouveautes": "L'application change de nom et de présentation : « ProxiPause Administratif » devient\n**ProxiPause Outils**, pour tous les postes de ProxiPause.\n\n- **Nouvelle présentation** : une page d'accueil avec des tuiles (« Bonjour Caroline »), une\n  recherche, les dernières opérations, et un écran clair en 3 étapes pour chaque outil.\n- **Premier lancement** : l'application demande votre prénom (et, si vous voulez, votre fonction)\n  pour préparer votre page d'accueil. Modifiable dans Réglages › Mon profil.\n- **Vos données suivent** : au premier lancement, le dossier `Documents\\ProxiPause Administratif`\n  est copié dans `Documents\\ProxiPause Outils`, vérifié, puis l'ancien dossier est renommé\n  « (ancien – copié vers ProxiPause Outils) ». Rien n'est supprimé. Si l'ancienne application est\n  encore installée, elle travaille désormais sur les mêmes données.\n- **Modules** : chaque outil est un module, avec son propre numéro de version. Installation de\n  base : Protection des données et Historique & rapports. Les autres outils s'ajoutent depuis\n  « + Ajouter un module » : il suffit de cliquer sur « Installer », le module est téléchargé et\n  rangé par l'application (le dossier partagé et l'installation depuis un fichier restent possibles,\n  repliés en bas de la page, pour un PC sans internet).\n- **Mises à jour automatiques** : quand le PC est connecté, l'application vérifie chaque jour si une\n  nouvelle version d'un module est publiée ; une carte « Mise à jour disponible » apparaît alors sur\n  l'accueil (« Mettre à jour » ou « Plus tard », rappel dans 7 jours).\n- **Mise à jour de l'application** : quand une nouvelle version de ProxiPause Outils est publiée,\n  l'accueil le signale ; elle s'installe seulement si vous cliquez sur « Installer maintenant » et\n  confirmez (l'application se ferme, s'installe en une minute environ, puis se rouvre ; vos données ne\n  bougent pas). Aussi dans Réglages › À propos et aide › « Rechercher une nouvelle version ».\n- **Sécurité des mises à jour** : avant d'installer une nouvelle version d'un module, ses données\n  sont sauvegardées ; en cas de problème, l'ancienne version revient toute seule. Réglages › Mes\n  modules permet aussi de revenir à la version précédente ou de désinstaller (les données restent).\n- **Réglages** : profil, modules, ordre et affichage des tuiles de l'accueil, dossier des données\n  (sauvegarde complète, restauration), nouveautés, mode d'emploi, journal des erreurs.\n- **Mise en page conforme à la maquette validée** (`docs/maquettes/accueil_reference.html`) : contenu dans\n  une colonne centrée avec des marges, bandeau crème avec son trait vert, « Mes modules » et « Dernières\n  opérations » ; même cadre sur tous les écrans.\n- **Protection des données 2.0.1** : mêmes contrôles qu'en 2.2, présentés en 4 gros boutons\n  (Vérification RGPD, Anonymiser, Reconstruire, Masquer) ; fichiers à glisser-déposer.\n- **Historique & rapports 2.0.1** : chaque opération indique le prénom de la personne et la version\n  du module utilisé ; export Excel / CSV comme avant.\n- Installation sans droits administrateur et sans Anaconda ; nouvelle icône « tasse modules ».\n- **Transformation PNM 2.0.1** (module du catalogue, à ajouter depuis « + Ajouter un module ») :\n  mêmes règles qu'en 2.2 (journaux, comptes à 6 chiffres, table des clients EBP → Sage, contrôle de\n  l'équilibre), en 3 étapes avec glisser-déposer du PNM ; la tuile indique si le PNM du mois est fait.\n- Pas encore dans la 3.0.0 : Relevé bancaire et Bons de livraison (ils arrivent comme modules du\n  catalogue dans les lots suivants).",
+    "version": "3.1.0",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.1.0/ProxiPause_Outils_3.1.0_installation.exe",
+    "sha256": "dc477e90c1885505aa0d5591dee827deea6706d06b2a4719897848f4cecc9169",
+    "taille": 109143801,
+    "titre": "3.1.0 – 30/11/2026 – Protection des données : vérifier un fichier case par case",
+    "nouveautes": "- **Protection des données 2.1.0 – nouvel écran « Vérifier un fichier »** (maquette\n  `docs/maquettes/protection_donnees_A+B.png`) :\n  - le fichier s'affiche directement : Excel / CSV comme dans Excel (lettres de colonnes, numéros de\n    lignes, onglets avec un point rouge tant qu'il reste un problème), PDF page par page, Word en texte\n    suivi (paragraphe par paragraphe), image ;\n  - chaque problème est localisé en clair : « Onglet « Clients » · Cellule F7 », « Colonne D « Téléphone »\n    · D2 à D13 », « Lignes 5 et 9 », « Page 2 · ligne 14 » ; un clic sur un point ouvre le bon onglet ou la\n    bonne page et encadre la case, un clic sur une case surlignée sélectionne le point ;\n  - barre « Point 2 sur 4 · Précédent · Suivant », progression, et pour chaque point les actions : Effacer\n    la cellule, Remplacer par un code, Retirer la colonne, Ce n'est pas un problème ;\n  - les commentaires Excel (notes) sont maintenant contrôlés ; ils ne sont jamais recopiés dans le fichier\n    anonymisé ;\n  - « Anonymiser ce fichier » reprend les choix faits case par case ; une case effacée est gardée dans le\n    coffre et remise à la reconstruction (les fichiers anonymisés avant restent reconstruits comme avant) ;\n  - les images (scan, photo) sont acceptées : aperçu, « à vérifier à l'œil », masquage de zones à la main\n    (copie sans les informations du fichier) ;\n  - sécurité : les valeurs des cases ne s'affichent qu'à l'écran ; l'historique, les rapports et les\n    journaux ne gardent que l'onglet ou la page, la référence de la case et le type de problème.",
     "publie_le": "2026-11-30"
   }
 }
