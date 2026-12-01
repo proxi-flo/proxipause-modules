@@ -1,7 +1,7 @@
 {
   "format": 1,
   "application": "ProxiPause Outils",
-  "version_application": "3.2.0",
+  "version_application": "3.3.0",
   "modules": [
     {
       "id": "historique",
@@ -9,17 +9,17 @@
       "description": "Toutes les opérations faites, avec leurs fichiers.",
       "sous_titre": "Opérations, contrôles et rapports",
       "categorie": "Pour tous les postes",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "version_min_appli": "3.0.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouvelle icône et présentation de la tuile, comme sur la maquette validée.",
-      "fichier": "modules/historique/historique-2.0.1.ppmod",
-      "sha256": "2705dc2c4202161c171e93a629a37b7c1279ba43640402729cb8c7cf2b264221",
-      "taille": 4330,
+      "nouveautes": "La grande recherche de l'accueil trouve ce module (historique, rapports, opérations…).",
+      "fichier": "modules/historique/historique-2.0.2.ppmod",
+      "sha256": "ae4de8f5b30d6d16d7126bf4bcd0dc8dedb7f4ff5a63faf8d9656cdf3c0ba895",
+      "taille": 4384,
       "installation_de_base": true,
-      "publie_le": "2026-11-30"
+      "publie_le": "2026-12-01"
     },
     {
       "id": "pnm",
@@ -27,18 +27,18 @@
       "description": "Transformer l'export EBP pour l'importer dans Sage 100.",
       "sous_titre": "Export EBP → import Sage 100",
       "categorie": "Comptabilité",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "version_min_appli": "3.2.0",
       "fonctions_suggerees": [
         "Comptabilité",
         "Direction"
       ],
-      "nouveautes": "Choix de la société avant la transformation (ACCOM, ADL, FERRERO : VE → VEN ; PROXIPAUSE : VE reste VE) ; colonnes Échéance, Type et Devise, et position de chaque colonne dans le fichier PNM.",
-      "fichier": "modules/pnm/pnm-2.1.0.ppmod",
-      "sha256": "be91c9b54a2e432101b31d350054b3afa5572e712fd0e7fcb35ff730c4bdbd8a",
-      "taille": 12561,
+      "nouveautes": "Pastille « PNM de [mois] pas encore fait » sur l'accueil ; la grande recherche trouve ce module (PNM, EBP, Sage, factures…).",
+      "fichier": "modules/pnm/pnm-2.1.1.ppmod",
+      "sha256": "b5cd9663d60f537f1eb7b9b5f44f75dc608ab52f35c149c97d4bb574bb81f457",
+      "taille": 12763,
       "installation_de_base": false,
-      "publie_le": "2026-11-30"
+      "publie_le": "2026-12-01"
     },
     {
       "id": "rgpd",
@@ -46,26 +46,26 @@
       "description": "Vérifier, anonymiser ou masquer un fichier avant de l'envoyer à une IA.",
       "sous_titre": "Avant tout envoi à une IA : vérifier, anonymiser, reconstruire, masquer",
       "categorie": "Pour tous les postes",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "version_min_appli": "3.1.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Choisir vous-même les cases (clic, Ctrl + clic, colonne entière), voir le fichier modifié puis valider ou revenir en arrière ; plus d'étape « Régler ».",
-      "fichier": "modules/rgpd/rgpd-2.2.0.ppmod",
-      "sha256": "3e523bcf0522c9994446fd6c556c3727dc8e6edd749d6dfce6e2cdb7cf23f57c",
-      "taille": 40089,
+      "nouveautes": "La grande recherche de l'accueil trouve ce module et ses outils (Vérifier, Anonymiser, Reconstruire, Masquer un PDF).",
+      "fichier": "modules/rgpd/rgpd-2.2.1.ppmod",
+      "sha256": "ea7b44bcfc1c13c8a709dfd26d8f4faf5b47587526ac5fb5e26e3fc816404870",
+      "taille": 40368,
       "installation_de_base": true,
-      "publie_le": "2026-11-30"
+      "publie_le": "2026-12-01"
     }
   ],
   "installateur": {
-    "version": "3.2.0",
-    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.2.0/ProxiPause_Outils_3.2.0_installation.exe",
-    "sha256": "61d35514e5aad05e33e7017585cb11a01a1c80db83f0a55b4af68494123d5e0e",
-    "taille": 109152494,
-    "titre": "3.2.0 – 30/11/2026 – Transformation PNM 2.1.0 : choix de la société",
-    "nouveautes": "- **Transformation PNM 2.1.0** (maquette `docs/maquettes/pnm_societes.png`) :\n  - étape 01 « Pour quelle société ? » avant la transformation : ACCOM, ADL et FERRERO passent le journal\n    VE en VEN ; PROXIPAUSE garde VE. Les autres règles (comptes à 6 chiffres, table des clients, préfixe\n    411) ne changent pas ;\n  - la société est présélectionnée d'après la 1re ligne du fichier PNM ; si votre choix est différent,\n    l'application vous prévient avant l'export (sans bloquer) ;\n  - les sociétés et leurs journaux se règlent dans « Réglages du module » : une nouvelle société s'ajoute\n    sans modifier le programme ;\n  - la société choisie est enregistrée dans l'historique de l'export ;\n  - tableau de vérification : la position de chaque colonne dans le fichier PNM sous son titre\n    (ex. « col. 78-83 »), et les colonnes Échéance (JJ/MM/AA), Type d'écriture et Devise, affichées\n    seulement et recopiées à l'identique.\n- Application 3.2.0 : la devise est lue en col. 139-141 du fichier PNM (position vérifiée sur un export EBP réel ; règle commune de transformation). Le fichier fictif `exemples/pnm_fictif_test.pnm` reprend exactement ce format (lignes de 141 caractères), avec son fichier final attendu pour un test automatique.",
-    "publie_le": "2026-11-30"
+    "version": "3.3.0",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.3.0/ProxiPause_Outils_3.3.0_installation.exe",
+    "sha256": "72443ad609ed5c13c52cf96ec07234183cb88b867684e7e3e0a7681f24ef6cd4",
+    "taille": 109157611,
+    "titre": "3.3.0 – 01/12/2026 – Nouveau bandeau d'accueil",
+    "nouveautes": "- Accueil : nouveau bandeau, comme la maquette validée (variante B2) : le badge « ProxiPause Outils »\n  autour de la tasse, « Bonjour [prénom], que voulez-vous faire ? », la date du jour et une grande barre\n  de recherche au centre.\n- La grande recherche ouvre directement le bon module ou le bon outil (ex. « masquer un pdf » ouvre\n  « Masquer un PDF ») ; elle cherche dans le nom, la description et les mots-clés de chaque module,\n  sans tenir compte des accents ni des majuscules. Entrée ouvre le premier résultat.\n- Sous la recherche, des pastilles : d'abord ce qui reste à faire (point corail, ex. « PNM de novembre\n  pas encore fait »), puis vos modules les plus utilisés. Chaque pastille ouvre son module.\n- En haut à droite, votre initiale (pastille corail) ouvre « Mon profil ».\n- Correction : la date affichée sur l'accueil est recalculée à chaque ouverture et change à minuit si\n  l'application reste ouverte (elle pouvait rester sur la veille).\n- Autres écrans : bandeau plus fin, « ← Accueil » et le logo réduit « tasse + ProxiPause Outils ».\n  L'arc vert décoratif est supprimé.\n- Modules : Protection des données 2.2.1, Historique & rapports 2.0.2 et Transformation PNM 2.1.1\n  déclarent leurs mots-clés pour la recherche ; Transformation PNM affiche la pastille « PNM de [mois]\n  pas encore fait ».",
+    "publie_le": "2026-12-01"
   }
 }
