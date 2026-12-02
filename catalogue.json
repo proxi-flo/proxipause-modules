@@ -1,7 +1,7 @@
 {
   "format": 1,
   "application": "ProxiPause Outils",
-  "version_application": "3.3.0",
+  "version_application": "3.4.0",
   "modules": [
     {
       "id": "historique",
@@ -9,17 +9,17 @@
       "description": "Toutes les opérations faites, avec leurs fichiers.",
       "sous_titre": "Opérations, contrôles et rapports",
       "categorie": "Pour tous les postes",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "version_min_appli": "3.0.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "La grande recherche de l'accueil trouve ce module (historique, rapports, opérations…).",
-      "fichier": "modules/historique/historique-2.0.2.ppmod",
-      "sha256": "ae4de8f5b30d6d16d7126bf4bcd0dc8dedb7f4ff5a63faf8d9656cdf3c0ba895",
-      "taille": 4384,
+      "nouveautes": "Pour une opération « À vérifier » : la raison en clair et un lien « Rouvrir le contrôle ».",
+      "fichier": "modules/historique/historique-2.0.3.ppmod",
+      "sha256": "28f6e6fd89c8997c9875037df7392523c56f58961e346c580eba90b07d0aa49f",
+      "taille": 4791,
       "installation_de_base": true,
-      "publie_le": "2026-12-01"
+      "publie_le": "2026-12-02"
     },
     {
       "id": "pnm",
@@ -27,18 +27,18 @@
       "description": "Transformer l'export EBP pour l'importer dans Sage 100.",
       "sous_titre": "Export EBP → import Sage 100",
       "categorie": "Comptabilité",
-      "version": "2.1.1",
-      "version_min_appli": "3.2.0",
+      "version": "2.1.2",
+      "version_min_appli": "3.3.1",
       "fonctions_suggerees": [
         "Comptabilité",
         "Direction"
       ],
-      "nouveautes": "Pastille « PNM de [mois] pas encore fait » sur l'accueil ; la grande recherche trouve ce module (PNM, EBP, Sage, factures…).",
-      "fichier": "modules/pnm/pnm-2.1.1.ppmod",
-      "sha256": "b5cd9663d60f537f1eb7b9b5f44f75dc608ab52f35c149c97d4bb574bb81f457",
-      "taille": 12763,
+      "nouveautes": "Le PNM d'un mois compte comme fait dès qu'il est exporté pour les écritures de ce mois ; l'historique indique « PNM novembre 2026 · ACCOM », « Contrôle OK » ou la raison en clair de « À vérifier », avec un lien pour rouvrir le contrôle.",
+      "fichier": "modules/pnm/pnm-2.1.2.ppmod",
+      "sha256": "4f9bb1cb1d1ae110905506e8c83a40f3dc2bc842bd967054764afa0f72befb19",
+      "taille": 13919,
       "installation_de_base": false,
-      "publie_le": "2026-12-01"
+      "publie_le": "2026-12-02"
     },
     {
       "id": "rgpd",
@@ -60,12 +60,12 @@
     }
   ],
   "installateur": {
-    "version": "3.3.0",
-    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.3.0/ProxiPause_Outils_3.3.0_installation.exe",
-    "sha256": "72443ad609ed5c13c52cf96ec07234183cb88b867684e7e3e0a7681f24ef6cd4",
-    "taille": 109157611,
-    "titre": "3.3.0 – 01/12/2026 – Nouveau bandeau d'accueil",
-    "nouveautes": "- Accueil : nouveau bandeau, comme la maquette validée (variante B2) : le badge « ProxiPause Outils »\n  autour de la tasse, « Bonjour [prénom], que voulez-vous faire ? », la date du jour et une grande barre\n  de recherche au centre.\n- La grande recherche ouvre directement le bon module ou le bon outil (ex. « masquer un pdf » ouvre\n  « Masquer un PDF ») ; elle cherche dans le nom, la description et les mots-clés de chaque module,\n  sans tenir compte des accents ni des majuscules. Entrée ouvre le premier résultat.\n- Sous la recherche, des pastilles : d'abord ce qui reste à faire (point corail, ex. « PNM de novembre\n  pas encore fait »), puis vos modules les plus utilisés. Chaque pastille ouvre son module.\n- En haut à droite, votre initiale (pastille corail) ouvre « Mon profil ».\n- Correction : la date affichée sur l'accueil est recalculée à chaque ouverture et change à minuit si\n  l'application reste ouverte (elle pouvait rester sur la veille).\n- Autres écrans : bandeau plus fin, « ← Accueil » et le logo réduit « tasse + ProxiPause Outils ».\n  L'arc vert décoratif est supprimé.\n- Modules : Protection des données 2.2.1, Historique & rapports 2.0.2 et Transformation PNM 2.1.1\n  déclarent leurs mots-clés pour la recherche ; Transformation PNM affiche la pastille « PNM de [mois]\n  pas encore fait ».",
-    "publie_le": "2026-12-01"
+    "version": "3.4.0",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.4.0/ProxiPause_Outils_3.4.0_installation.exe",
+    "sha256": "b53c38f2af7f03c94fdcf17b217006897dca7c930bcf834c2b2bbb50740966b8",
+    "taille": 109265167,
+    "titre": "3.4.0 – 02/12/2026 – Accueil compact",
+    "nouveautes": "- Accueil plus compact, comme la maquette validée (variante C1) : le badge « ProxiPause Outils » en petit à\n  gauche, « Bonjour [prénom] », la date du jour (recalculée à chaque ouverture et à minuit) et une ligne\n  « À faire : » avec seulement les tâches (ex. « PNM de novembre »), qui ouvrent le module. À droite, la roue\n  crantée seule (Réglages, qui contient « Mon profil »).\n- Plus de grande barre de recherche ni de pastille avec l'initiale. Une petite recherche « Rechercher un\n  module » apparaît à droite de « Mes modules » à partir de 8 modules : elle filtre les tuiles en direct (nom,\n  description, mots-clés), sans tenir compte des accents ni des majuscules, et tolère les petites fautes.\n- Tuiles plus compactes, dans une seule grille : elles sont visibles sans défiler sur un portable (1366 × 768).\n- Autres écrans : « ← Accueil », le logo réduit « tasse + ProxiPause Outils » et la roue crantée.",
+    "publie_le": "2026-12-02"
   }
 }
