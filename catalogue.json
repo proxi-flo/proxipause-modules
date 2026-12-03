@@ -1,7 +1,7 @@
 {
   "format": 1,
   "application": "ProxiPause Outils",
-  "version_application": "3.4.0",
+  "version_application": "3.5.0",
   "modules": [
     {
       "id": "historique",
@@ -57,15 +57,33 @@
       "taille": 40368,
       "installation_de_base": true,
       "publie_le": "2026-12-01"
+    },
+    {
+      "id": "tableau_de_bord",
+      "nom": "Tableau de bord",
+      "description": "Vos chiffres en graphiques, en posant une question sur un tableau Excel ou CSV.",
+      "sous_titre": "Vos chiffres en graphiques, en posant une question",
+      "categorie": "Pour tous les postes",
+      "version": "1.0.0",
+      "version_min_appli": "3.5.0",
+      "fonctions_suggerees": [
+        "Tous"
+      ],
+      "nouveautes": "Nouveau module : vos chiffres en graphiques à partir d'un tableau Excel ou CSV. Posez une question en français ou choisissez une idée ; épinglez les résultats dans « Mes tableaux de bord » et mettez-les à jour chaque mois avec le nouveau fichier (export PDF et Excel).",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.0.0.ppmod",
+      "sha256": "90ee7ae3a9ed729d11fbd273535aa01bf18945cb80de971b56c03a88499ab664",
+      "taille": 119870,
+      "installation_de_base": false,
+      "publie_le": "2026-12-03"
     }
   ],
   "installateur": {
-    "version": "3.4.0",
-    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.4.0/ProxiPause_Outils_3.4.0_installation.exe",
-    "sha256": "b53c38f2af7f03c94fdcf17b217006897dca7c930bcf834c2b2bbb50740966b8",
-    "taille": 109265167,
-    "titre": "3.4.0 – 02/12/2026 – Accueil compact",
-    "nouveautes": "- Accueil plus compact, comme la maquette validée (variante C1) : le badge « ProxiPause Outils » en petit à\n  gauche, « Bonjour [prénom] », la date du jour (recalculée à chaque ouverture et à minuit) et une ligne\n  « À faire : » avec seulement les tâches (ex. « PNM de novembre »), qui ouvrent le module. À droite, la roue\n  crantée seule (Réglages, qui contient « Mon profil »).\n- Plus de grande barre de recherche ni de pastille avec l'initiale. Une petite recherche « Rechercher un\n  module » apparaît à droite de « Mes modules » à partir de 8 modules : elle filtre les tuiles en direct (nom,\n  description, mots-clés), sans tenir compte des accents ni des majuscules, et tolère les petites fautes.\n- Tuiles plus compactes, dans une seule grille : elles sont visibles sans défiler sur un portable (1366 × 768).\n- Autres écrans : « ← Accueil », le logo réduit « tasse + ProxiPause Outils » et la roue crantée.",
-    "publie_le": "2026-12-02"
+    "version": "3.5.0",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.5.0/ProxiPause_Outils_3.5.0_installation.exe",
+    "sha256": "ae6b597e8d7b1a3d8d22fde2dd42dd6efbc5f6c16d3af50717e05fec079ba933",
+    "taille": 116662456,
+    "titre": "3.5.0 – 03/12/2026 – Nouveau module « Tableau de bord »",
+    "nouveautes": "- L'application contient désormais pandas, la bibliothèque de calcul utilisée par le nouveau module\n  « Tableau de bord » (graphiques à partir d'un tableau Excel ou CSV). Rien ne change pour les autres modules.\n- Nouveau module du catalogue « Tableau de bord » 1.0 (catégorie « Pour tous les postes ») :\n  - « Analyser un tableau » : un fichier Excel ou CSV, les colonnes reconnues en clair (corrigibles), des idées\n    adaptées au fichier, un assistant de création, ou une question en français (les phrases courantes sont\n    comprises sans IA ; les autres sont traduites en calculs par IAproxi s'il est installé). Réponse en une\n    phrase, chiffres clés, graphique choisi automatiquement, « Comment c'est calculé », export Excel, image.\n  - Tous les nombres sont calculés par le programme sur le PC ; l'IA ne produit jamais un chiffre.\n  - « Mes tableaux de bord » : épingler un résultat, réorganiser les graphiques en les faisant glisser, menu\n    « ⋯ » (titre, type de graphique, taille, supprimer), « Mettre à jour avec un nouveau fichier » (les périodes\n    suivent le fichier ; correspondance demandée une fois si une colonne a changé de nom), export PDF et Excel.\n  - L'historique ne garde que le nom du tableau de bord, le nombre de lignes et la durée.",
+    "publie_le": "2026-12-03"
   }
 }
