@@ -64,15 +64,15 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un tableau Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouveau module : vos chiffres en graphiques à partir d'un tableau Excel ou CSV. Posez une question en français ou choisissez une idée ; épinglez les résultats dans « Mes tableaux de bord » et mettez-les à jour chaque mois avec le nouveau fichier (export PDF et Excel).",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.0.0.ppmod",
-      "sha256": "90ee7ae3a9ed729d11fbd273535aa01bf18945cb80de971b56c03a88499ab664",
-      "taille": 119870,
+      "nouveautes": "Corrections : « Changer de fichier » fonctionne à nouveau ; nouveaux boutons « Ouvrir dans Excel », « Relire le fichier » (après une modification) et « Fermer ce fichier » ; le fichier n'est plus gardé ouvert, Excel peut donc l'enregistrer et Windows le renommer ou le supprimer.",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.0.1.ppmod",
+      "sha256": "22db738e75c09745aae5467ef23906e762ef620489d8723afbc1ada06176655c",
+      "taille": 120486,
       "installation_de_base": false,
       "publie_le": "2026-12-03"
     }
