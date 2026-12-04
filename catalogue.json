@@ -1,7 +1,7 @@
 {
   "format": 1,
   "application": "ProxiPause Outils",
-  "version_application": "3.5.0",
+  "version_application": "3.5.1",
   "modules": [
     {
       "id": "historique",
@@ -61,29 +61,29 @@
     {
       "id": "tableau_de_bord",
       "nom": "Tableau de bord",
-      "description": "Vos chiffres en graphiques, en posant une question sur un tableau Excel ou CSV.",
+      "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Corrections : « Changer de fichier » fonctionne à nouveau ; nouveaux boutons « Ouvrir dans Excel », « Relire le fichier » (après une modification) et « Fermer ce fichier » ; le fichier n'est plus gardé ouvert, Excel peut donc l'enregistrer et Windows le renommer ou le supprimer.",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.0.1.ppmod",
-      "sha256": "22db738e75c09745aae5467ef23906e762ef620489d8723afbc1ada06176655c",
-      "taille": 120486,
+      "nouveautes": "Préparation automatique du tableau (onglet, lignes de titre et de total ignorées, noms de colonnes sur une ou deux lignes), résumée en une ligne avec « Modifier » ; « + Ajouter un tableau » (lignes ajoutées à la suite, ou tableaux reliés par une colonne commune, avec le bilan des lignes sans correspondance) ; colonnes cliquables dans « Comment c'est calculé » ; deux regroupements en barres empilées avec le même résultat en tableau ; fichiers .xls (avec ProxiPause Outils 3.5.1).",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.1.0.ppmod",
+      "sha256": "c611690b6177d9b27e1cf6b13be9383c3136d805f63fb7ca9260b4d9af232012",
+      "taille": 148543,
       "installation_de_base": false,
-      "publie_le": "2026-12-03"
+      "publie_le": "2026-12-04"
     }
   ],
   "installateur": {
-    "version": "3.5.0",
-    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.5.0/ProxiPause_Outils_3.5.0_installation.exe",
-    "sha256": "ae6b597e8d7b1a3d8d22fde2dd42dd6efbc5f6c16d3af50717e05fec079ba933",
-    "taille": 116662456,
-    "titre": "3.5.0 – 03/12/2026 – Nouveau module « Tableau de bord »",
-    "nouveautes": "- L'application contient désormais pandas, la bibliothèque de calcul utilisée par le nouveau module\n  « Tableau de bord » (graphiques à partir d'un tableau Excel ou CSV). Rien ne change pour les autres modules.\n- Nouveau module du catalogue « Tableau de bord » 1.0 (catégorie « Pour tous les postes ») :\n  - « Analyser un tableau » : un fichier Excel ou CSV, les colonnes reconnues en clair (corrigibles), des idées\n    adaptées au fichier, un assistant de création, ou une question en français (les phrases courantes sont\n    comprises sans IA ; les autres sont traduites en calculs par IAproxi s'il est installé). Réponse en une\n    phrase, chiffres clés, graphique choisi automatiquement, « Comment c'est calculé », export Excel, image.\n  - Tous les nombres sont calculés par le programme sur le PC ; l'IA ne produit jamais un chiffre.\n  - « Mes tableaux de bord » : épingler un résultat, réorganiser les graphiques en les faisant glisser, menu\n    « ⋯ » (titre, type de graphique, taille, supprimer), « Mettre à jour avec un nouveau fichier » (les périodes\n    suivent le fichier ; correspondance demandée une fois si une colonne a changé de nom), export PDF et Excel.\n  - L'historique ne garde que le nom du tableau de bord, le nombre de lignes et la durée.",
-    "publie_le": "2026-12-03"
+    "version": "3.5.1",
+    "url": "https://github.com/proxi-flo/proxipause-modules/releases/download/appli-3.5.1/ProxiPause_Outils_3.5.1_installation.exe",
+    "sha256": "56f8b4830c77f1d3be2d02e76931f1ed722a5fc22c0add785d958be3c9491d34",
+    "taille": 116813158,
+    "titre": "3.5.1 – 04/12/2026 – Lecture des fichiers .xls",
+    "nouveautes": "- L'application sait lire les fichiers Excel 97-2003 (.xls), utilisés par le Tableau de bord 1.1.",
+    "publie_le": "2026-12-04"
   }
 }
