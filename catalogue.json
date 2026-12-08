@@ -64,17 +64,17 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.1.0",
+      "version": "1.2.2",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Préparation automatique du tableau (onglet, lignes de titre et de total ignorées, noms de colonnes sur une ou deux lignes), résumée en une ligne avec « Modifier » ; « + Ajouter un tableau » (lignes ajoutées à la suite, ou tableaux reliés par une colonne commune, avec le bilan des lignes sans correspondance) ; colonnes cliquables dans « Comment c'est calculé » ; deux regroupements en barres empilées avec le même résultat en tableau ; fichiers .xls (avec ProxiPause Outils 3.5.1).",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.1.0.ppmod",
-      "sha256": "c611690b6177d9b27e1cf6b13be9383c3136d805f63fb7ca9260b4d9af232012",
-      "taille": 148543,
+      "nouveautes": "Nouvelle fenêtre « Créer un calcul » : jusqu'à 4 mesures et 3 catégories (ex. fournisseur puis famille), comparaison des années (colonne de dates ou un fichier par année), des mois ou des fichiers, à période égale quand la dernière année est incomplète ; filtres « garder » ou « exclure » ; derniers choix retrouvés à la réouverture et calculs enregistrés (« Enregistrer sous »). Résultat comparatif en graphique par blocs et en tableau dépliable avec évolution et écart, export Excel repliable.",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.2.2.ppmod",
+      "sha256": "875f0405082e2847e54d58992a15652c32721319ae55dc691666d50285ef13b7",
+      "taille": 179225,
       "installation_de_base": false,
-      "publie_le": "2026-12-04"
+      "publie_le": "2026-12-08"
     }
   ],
   "installateur": {
