@@ -4,6 +4,24 @@
   "version_application": "3.5.1",
   "modules": [
     {
+      "id": "fusion_de_data",
+      "nom": "Fusion de data",
+      "description": "Rassembler les onglets d'un classeur ou plusieurs fichiers Excel / CSV en un seul tableau, ou séparer un tableau en onglets ou en fichiers.",
+      "sous_titre": "Rassembler ou séparer des tableaux Excel",
+      "categorie": "Pour tous les postes",
+      "version": "1.0.0",
+      "version_min_appli": "3.5.0",
+      "fonctions_suggerees": [
+        "Tous"
+      ],
+      "nouveautes": "Nouveau module : fusionner les onglets d'un fichier ou plusieurs fichiers (colonnes rapprochées, produits écrits différemment regroupés, table de correspondance facultative), séparer un tableau en onglets ou en fichiers ; lignes et totaux contrôlés au centime.",
+      "fichier": "modules/fusion_de_data/fusion_de_data-1.0.0.ppmod",
+      "sha256": "c75da7f42fe7e6e61e86dc35d087f7695f4fc9f72d26ffcebab1bfa3743fca56",
+      "taille": 51990,
+      "installation_de_base": false,
+      "publie_le": "2026-12-08"
+    },
+    {
       "id": "historique",
       "nom": "Historique & rapports",
       "description": "Toutes les opérations faites, avec leurs fichiers.",
@@ -64,15 +82,15 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
       "nouveautes": "Nouvelle fenêtre « Créer un calcul » : jusqu'à 4 mesures et 3 catégories (ex. fournisseur puis famille), comparaison des années (colonne de dates ou un fichier par année), des mois ou des fichiers, à période égale quand la dernière année est incomplète ; filtres « garder » ou « exclure » ; derniers choix retrouvés à la réouverture et calculs enregistrés (« Enregistrer sous »). Résultat comparatif en graphique par blocs et en tableau dépliable avec évolution et écart, export Excel repliable.",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.2.2.ppmod",
-      "sha256": "875f0405082e2847e54d58992a15652c32721319ae55dc691666d50285ef13b7",
-      "taille": 179225,
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.2.3.ppmod",
+      "sha256": "1c3056bf348a977aa0abefb1fd3e9a23b92f8c2fe82ab61fb3d5bdab2747826e",
+      "taille": 179472,
       "installation_de_base": false,
       "publie_le": "2026-12-08"
     }
