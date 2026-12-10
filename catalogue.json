@@ -9,17 +9,17 @@
       "description": "Rassembler les onglets d'un classeur ou plusieurs fichiers Excel / CSV en un seul tableau, ou séparer un tableau en onglets ou en fichiers.",
       "sous_titre": "Rassembler ou séparer des tableaux Excel",
       "categorie": "Pour tous les postes",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Nouveau module : fusionner les onglets d'un fichier ou plusieurs fichiers (colonnes rapprochées, produits écrits différemment regroupés, table de correspondance facultative), séparer un tableau en onglets ou en fichiers ; lignes et totaux contrôlés au centime.",
-      "fichier": "modules/fusion_de_data/fusion_de_data-1.0.1.ppmod",
-      "sha256": "010aa24d11ff40cf499d492ef4c1ee4d6bdc46b8d2a39597d9be94dcb677d41a",
-      "taille": 61710,
+      "nouveautes": "Nouvelle étape « Préparer les onglets » : les lignes de titre, les lignes vides et les lignes de somme (« Total », =SOMME, =SOUS.TOTAL) sont enlevées automatiquement ; une somme collée sans formule est signalée « À vérifier ». Clic sur un numéro de ligne pour l'enlever ou la remettre, bouton « Garder », annulation sur plusieurs niveaux, bilan du total, règles pour tous les onglets, réglages réappliqués le mois suivant.",
+      "fichier": "modules/fusion_de_data/fusion_de_data-1.1.0.ppmod",
+      "sha256": "9279d46246de5438755b39d43e2b00ed86b04c98aef511c2cbc05180a6563609",
+      "taille": 76586,
       "installation_de_base": false,
-      "publie_le": "2026-12-08"
+      "publie_le": "2026-12-10"
     },
     {
       "id": "historique",
@@ -82,17 +82,17 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.3.0",
+      "version": "1.4.1",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "Tableaux à double entrée (ex. trésorerie : les mois en colonnes, des libellés en lignes avec rubriques, sous-totaux et solde) : l'application propose de les « remettre à plat » pour pouvoir les calculer. Écran « Voir d'abord » : type de chaque ligne (détail, total, position, rubrique) modifiable d'un clic, lignes à garder, vérification des totaux (un écart est signalé, jamais corrigé). Ensuite, les totaux ne sont jamais additionnés avec le détail et la trésorerie de fin de mois prend la dernière valeur, jamais la somme. Choix réappliqués au fichier du mois prochain.",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.3.0.ppmod",
-      "sha256": "44bb16d7123ce3760d557506c9c68fbc8b4ad4fe8fb1a3fda77acacff9cc4afd",
-      "taille": 198154,
+      "nouveautes": "1.4.1 : sur un fichier de trésorerie, « Créer un calcul » ouvre la fenêtre du tableau de bord Trésorerie (choix des lignes), même après « Non, analyser autrement ». Fichier de trésorerie quotidienne reconnu dès le dépôt (un bloc de colonnes par jour, une colonne par banque, des sections « TOTAL … », le solde de chaque banque et la trésorerie réelle) : « Ouvrir le tableau de bord Trésorerie », déjà prêt, sans aucun réglage. Trésorerie réelle et solde de chaque banque à la date « à jour au » (la dernière date saisie, jamais après aujourd'hui, modifiable), entrées et sorties du mois, courbe jour par jour avec point bas et seuil d'alerte réglable, entrées et sorties par semaine ou par mois, sorties par catégorie avec le détail des lignes, questions rapides. « Ajouter un calcul » : vos propres calculs sur les lignes du fichier (une banque ou toutes, par jour, semaine ou mois) ajoutés au tableau de bord, modifiables, déplaçables, retirables. Vérifications du fichier : cellules en erreur et lignes comptées dans aucun total signalées, jamais corrigées.",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.4.1.ppmod",
+      "sha256": "c39d2bc1e8b49d7070d854becb604ebfbd2caf3695d4d92b60b86e7f8b08be2c",
+      "taille": 231722,
       "installation_de_base": false,
-      "publie_le": "2026-12-08"
+      "publie_le": "2026-12-10"
     }
   ],
   "installateur": {
