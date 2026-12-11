@@ -82,15 +82,15 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.5.0",
+      "version": "1.7.0",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "1.5 : trésorerie – trois formats de fichiers lus (un bloc par jour et par banque, une colonne par jour, fichier avec macros lu sans jamais les exécuter) ; choix de l'onglet (chaque onglet décrit, l'onglet de chaque société retenu) ; une seule question si un rôle est douteux ; banques aux noms proches réunies ou distinguées ; « Mes lignes d'intérêt » : totaux, détails et fins de contrat, types modifiables d'un clic ; tableau de bord par société : chiffres clés, courbe par banque, prévu / réel, entrées et sorties réglables (période, pas, comparaison, seuils d'alerte), suivi d'une ligne jusqu'à sa fin, fins de contrats et de prêts ; « Ajouter un graphique » : ce que vous voulez, à volonté, déplaçable, dupliquable, supprimable (annulable).",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.5.0.ppmod",
-      "sha256": "a4f60b6d1ae74c1362c42d8df3fc255966615a78fd76eb247322061fad2aa47e",
-      "taille": 277206,
+      "nouveautes": "1.7 : trésorerie – nouveau format lu (une colonne par jour, sans banques, le SOLDE comme trésorerie) ; étapes jamais sautées ; ⚙ « Recommencer la configuration de cette société » ; « Que montrer ? » : toutes les lignes du fichier dans une seule liste, avec recherche et filtres, 1 à 6 lignes au choix ; « Comparer les lignes » : A face à B, écart et écart cumulé ; fiche client / fournisseur quand un même nom est en sorties et en entrées ; plus aucun titre ni montant coupé.",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.7.0.ppmod",
+      "sha256": "ab4b39e02b1d8af6c6b8451673915b926b6d84ec1b86cae33280918931e2b0a9",
+      "taille": 300374,
       "installation_de_base": false,
       "publie_le": "2026-12-11"
     }
