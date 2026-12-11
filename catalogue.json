@@ -4,6 +4,24 @@
   "version_application": "3.5.1",
   "modules": [
     {
+      "id": "aide_facturation",
+      "nom": "Aide à la facturation",
+      "description": "Calcul des montants à facturer aux fournisseurs selon les accords du cadencier (facturation groupement).",
+      "sous_titre": "Calcul des montants à facturer aux fournisseurs selon les accords",
+      "categorie": "Comptabilité",
+      "version": "1.0.1",
+      "version_min_appli": "3.5.0",
+      "fonctions_suggerees": [
+        "Comptabilité"
+      ],
+      "nouveautes": "1.0.1 : une ligne d'accord peut contenir plusieurs calculs (par ex. une RFA en % et un budget fixe), additionnés sur la facture et détaillés un par un ; libellé sur la facture libre pour chaque calcul ; export « Conditions des accords » lisible, à donner à un collègue qui peut l'importer avec tous les réglages ; le vrai cadencier s'importe (sans ID_LIGNE, noms de colonnes et mois sous toutes leurs formes, aperçu avant l'import, écran « Colonnes du fichier ») ; à l'étape 2, les tableaux du Tableau de bord sont listés directement et le tableau utilisé est celui de « Exporter en Excel » (période de chaque ligne contrôlée). 1.0 : facturation groupement – import du cadencier (une ligne par accord, une colonne par mois), lecture des conditions (taux, seuil, paliers en CA ou en volume, montant par unité, montant fixe) avec les mots repérés surlignés, contrôles des paliers (chevauchement, trou), réglages « À préciser » obligatoires avant validation, historique de chaque ligne et annulation ; mise à jour depuis un nouveau fichier ligne par ligne ; données de CA depuis le Tableau de bord ou les fichiers des fournisseurs (colonnes retenues par fournisseur) ; calcul au centime avec le détail, le CA par adhérent, la validation du montant et le récapitulatif Excel.",
+      "fichier": "modules/aide_facturation/aide_facturation-1.0.1.ppmod",
+      "sha256": "c2382b004b7902c23eda43971e95ce898cde45e1d768272b783c08e5cc49500d",
+      "taille": 117396,
+      "installation_de_base": false,
+      "publie_le": "2026-12-11"
+    },
+    {
       "id": "fusion_de_data",
       "nom": "Fusion de data",
       "description": "Rassembler les onglets d'un classeur ou plusieurs fichiers Excel / CSV en un seul tableau, ou séparer un tableau en onglets ou en fichiers.",
@@ -82,15 +100,15 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "1.7 : trésorerie – nouveau format lu (une colonne par jour, sans banques, le SOLDE comme trésorerie) ; étapes jamais sautées ; ⚙ « Recommencer la configuration de cette société » ; « Que montrer ? » : toutes les lignes du fichier dans une seule liste, avec recherche et filtres, 1 à 6 lignes au choix ; « Comparer les lignes » : A face à B, écart et écart cumulé ; fiche client / fournisseur quand un même nom est en sorties et en entrées ; plus aucun titre ni montant coupé.",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.7.0.ppmod",
-      "sha256": "ab4b39e02b1d8af6c6b8451673915b926b6d84ec1b86cae33280918931e2b0a9",
-      "taille": 300374,
+      "nouveautes": "1.7.1 : bouton « → Envoyer vers Aide à la facturation » (résultats, tableau comparatif, menu ⋯ des tableaux de bord) ; le tableau et l'export Excel montrent toutes les lignes (« Autres » seulement dans le graphique) ; les derniers calculs peuvent être choisis dans Aide à la facturation. 1.7 : trésorerie – nouveau format lu (une colonne par jour, sans banques, le SOLDE comme trésorerie) ; étapes jamais sautées ; ⚙ « Recommencer la configuration de cette société » ; « Que montrer ? » : toutes les lignes du fichier dans une seule liste, avec recherche et filtres, 1 à 6 lignes au choix ; « Comparer les lignes » : A face à B, écart et écart cumulé ; fiche client / fournisseur quand un même nom est en sorties et en entrées ; plus aucun titre ni montant coupé.",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.7.1.ppmod",
+      "sha256": "604f5dc876ca8476bc06b6bd42bc230b3dbcf833aed407f6bc46436e2c43c610",
+      "taille": 309216,
       "installation_de_base": false,
       "publie_le": "2026-12-11"
     }
