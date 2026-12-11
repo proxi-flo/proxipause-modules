@@ -82,17 +82,17 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "1.4.1 : sur un fichier de trésorerie, « Créer un calcul » ouvre la fenêtre du tableau de bord Trésorerie (choix des lignes), même après « Non, analyser autrement ». Fichier de trésorerie quotidienne reconnu dès le dépôt (un bloc de colonnes par jour, une colonne par banque, des sections « TOTAL … », le solde de chaque banque et la trésorerie réelle) : « Ouvrir le tableau de bord Trésorerie », déjà prêt, sans aucun réglage. Trésorerie réelle et solde de chaque banque à la date « à jour au » (la dernière date saisie, jamais après aujourd'hui, modifiable), entrées et sorties du mois, courbe jour par jour avec point bas et seuil d'alerte réglable, entrées et sorties par semaine ou par mois, sorties par catégorie avec le détail des lignes, questions rapides. « Ajouter un calcul » : vos propres calculs sur les lignes du fichier (une banque ou toutes, par jour, semaine ou mois) ajoutés au tableau de bord, modifiables, déplaçables, retirables. Vérifications du fichier : cellules en erreur et lignes comptées dans aucun total signalées, jamais corrigées.",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.4.1.ppmod",
-      "sha256": "c39d2bc1e8b49d7070d854becb604ebfbd2caf3695d4d92b60b86e7f8b08be2c",
-      "taille": 231722,
+      "nouveautes": "1.5 : trésorerie – trois formats de fichiers lus (un bloc par jour et par banque, une colonne par jour, fichier avec macros lu sans jamais les exécuter) ; choix de l'onglet (chaque onglet décrit, l'onglet de chaque société retenu) ; une seule question si un rôle est douteux ; banques aux noms proches réunies ou distinguées ; « Mes lignes d'intérêt » : totaux, détails et fins de contrat, types modifiables d'un clic ; tableau de bord par société : chiffres clés, courbe par banque, prévu / réel, entrées et sorties réglables (période, pas, comparaison, seuils d'alerte), suivi d'une ligne jusqu'à sa fin, fins de contrats et de prêts ; « Ajouter un graphique » : ce que vous voulez, à volonté, déplaçable, dupliquable, supprimable (annulable).",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.5.0.ppmod",
+      "sha256": "a4f60b6d1ae74c1362c42d8df3fc255966615a78fd76eb247322061fad2aa47e",
+      "taille": 277206,
       "installation_de_base": false,
-      "publie_le": "2026-12-10"
+      "publie_le": "2026-12-11"
     }
   ],
   "installateur": {
