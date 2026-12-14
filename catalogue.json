@@ -22,6 +22,24 @@
       "publie_le": "2026-12-11"
     },
     {
+      "id": "controle_fichier",
+      "nom": "Contrôle de fichier Excel",
+      "description": "Repérer les formules cassées, les totaux incomplets et les valeurs écrasées d'un fichier Excel, avant de l'analyser. Rien n'est corrigé : vous corrigez dans Excel.",
+      "sous_titre": "Repérez les formules cassées, les totaux incomplets et les valeurs écrasées avant d'analyser un fichier. Rien n'est corrigé : vous corrigez dans Excel.",
+      "categorie": "Pour tous les postes",
+      "version": "1.0.0",
+      "version_min_appli": "3.5.0",
+      "fonctions_suggerees": [
+        "Tous"
+      ],
+      "nouveautes": "1.0 : déposez un fichier Excel (.xlsx, .xlsm, .xls) et obtenez en quelques secondes la liste des anomalies probables, onglet par onglet, cellule par cellule : cellules en erreur et liens introuvables, formules différentes de leurs voisines, nombres tapés à la place d'une formule, totaux qui oublient des lignes, cumuls et soldes qui ne tombent pas juste, dates qui sautent, nombres enregistrés comme du texte, contenu caché. Aperçu de la zone avec les lignes comptées et oubliées, « Ouvrir dans Excel à la cellule », points ignorés avec motif, comparaison avec la version précédente, rapport PDF ou Excel. Le fichier n'est jamais modifié et les macros ne sont jamais lancées.",
+      "fichier": "modules/controle_fichier/controle_fichier-1.0.0.ppmod",
+      "sha256": "088cffd289acd261a778cd757365007ab12f909962948733541d1290bef27d1b",
+      "taille": 65772,
+      "installation_de_base": false,
+      "publie_le": "2026-12-14"
+    },
+    {
       "id": "fusion_de_data",
       "nom": "Fusion de data",
       "description": "Rassembler les onglets d'un classeur ou plusieurs fichiers Excel / CSV en un seul tableau, ou séparer un tableau en onglets ou en fichiers.",
