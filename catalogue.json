@@ -118,17 +118,17 @@
       "description": "Vos chiffres en graphiques, en posant une question sur un ou plusieurs tableaux Excel ou CSV.",
       "sous_titre": "Vos chiffres en graphiques, en posant une question",
       "categorie": "Pour tous les postes",
-      "version": "1.7.1",
+      "version": "1.8.0",
       "version_min_appli": "3.5.0",
       "fonctions_suggerees": [
         "Tous"
       ],
-      "nouveautes": "1.7.1 : bouton « → Envoyer vers Aide à la facturation » (résultats, tableau comparatif, menu ⋯ des tableaux de bord) ; le tableau et l'export Excel montrent toutes les lignes (« Autres » seulement dans le graphique) ; les derniers calculs peuvent être choisis dans Aide à la facturation. 1.7 : trésorerie – nouveau format lu (une colonne par jour, sans banques, le SOLDE comme trésorerie) ; étapes jamais sautées ; ⚙ « Recommencer la configuration de cette société » ; « Que montrer ? » : toutes les lignes du fichier dans une seule liste, avec recherche et filtres, 1 à 6 lignes au choix ; « Comparer les lignes » : A face à B, écart et écart cumulé ; fiche client / fournisseur quand un même nom est en sorties et en entrées ; plus aucun titre ni montant coupé.",
-      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.7.1.ppmod",
-      "sha256": "604f5dc876ca8476bc06b6bd42bc230b3dbcf833aed407f6bc46436e2c43c610",
-      "taille": 309216,
+      "nouveautes": "1.8.0 : vérifications du fichier de trésorerie refaites – chaque montant est contrôlé par SA propre formule, lue dans le fichier et recalculée à partir des cellules qu'elle cite (plus aucune relation supposée entre les lignes : « TOTAL TRESO REELLE » n'est plus comparé à la somme des soldes) ; case sans formule : « montant saisi à la main », sans alerte ; formule différente des jours voisins : erreur, avec la formule, les cellules citées et leurs libellés, le résultat recalculé et celui du fichier ; alertes répétées regroupées (« sur 5 jours, du … au … ») ; carte en trois blocs Erreur / À vérifier / Information. Représenter et comparer les cumuls – nouvelle étape « Valeurs » (par période ou cumulées depuis la date de départ, le 1er janvier, le 1er du mois ou une date choisie) ; comparaison à date égale (année ou mois précédent, courbes de l'année précédente en pointillés, tableau « À <date> » avec écart, évolution et entrées − sorties) ; « Comparer les lignes » accepte les cumuls et les soldes ; cumuls du fichier vérifiés par leur formule, avec la première date d'écart et « Voir où », au choix cumul recalculé ou cumul du fichier ; regroupement « Jour ». 1.7.1 : bouton « → Envoyer vers Aide à la facturation » (résultats, tableau comparatif, menu ⋯ des tableaux de bord) ; le tableau et l'export Excel montrent toutes les lignes (« Autres » seulement dans le graphique) ; les derniers calculs peuvent être choisis dans Aide à la facturation. 1.7 : trésorerie – nouveau format lu (une colonne par jour, sans banques, le SOLDE comme trésorerie) ; étapes jamais sautées ; ⚙ « Recommencer la configuration de cette société » ; « Que montrer ? » : toutes les lignes du fichier dans une seule liste, avec recherche et filtres, 1 à 6 lignes au choix ; « Comparer les lignes » : A face à B, écart et écart cumulé ; fiche client / fournisseur quand un même nom est en sorties et en entrées ; plus aucun titre ni montant coupé.",
+      "fichier": "modules/tableau_de_bord/tableau_de_bord-1.8.0.ppmod",
+      "sha256": "1e491f595c7ae767cc4bae48a2d2028752f68aee174e3e6d71a1d1397a123a8b",
+      "taille": 330103,
       "installation_de_base": false,
-      "publie_le": "2026-12-11"
+      "publie_le": "2026-12-14"
     }
   ],
   "installateur": {
